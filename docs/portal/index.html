@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Gestión empresarial | Black Mountain Research</title>
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header>
+<button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<img src="logo.webp" width="48" height="48" alt="Black Mountain Research">
+<div class="brand"><strong>Black Mountain Research</strong><small>Portal de gestión empresarial</small></div>
+<span id="identity"></span><button id="new" class="primary" disabled>Nueva tarea</button>
+</header>
+<div class="layout">
+<nav aria-label="Secciones"></nav>
+<main><div id="notice" role="status"></div><div id="view"></div></main>
+</div>
+<dialog aria-labelledby="panel-title"><div id="panel"></div></dialog>
+</body>
+</html>
